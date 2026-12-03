@@ -20,8 +20,8 @@ Este repositorio contiene muestras de las bases de datos reales que se utilizar�
 ## Fuentes originales
 
 - [CVE List – Archivo histórico de 2023](https://github.com/CVEProject/cvelistV5/releases/tag/cve_2023-12-31_0000Z)
-- [CVE List – Archivo histórico de 2024](https://github.com/CVEProject/cvelistV5/releases/tag/cve_2024-12-31_0000Z)
-- [CVE List – Archivo histórico del 31/12/2025](https://github.com/CVEProject/cvelistV5/releases/tag/cve_2025-12-31_0000Z)
+- [CVE List – Archivo de cierre de 2024](https://github.com/CVEProject/cvelistV5/releases/tag/cve_2025-01-01_0000Z)
+- [CVE List – Archivo de cierre de 2025](https://github.com/CVEProject/cvelistV5/releases/tag/cve_2026-01-01_0000Z)
 - [MITRE CWE – Versión 4.13](https://cwe.mitre.org/data/xml/cwec_v4.13.xml.zip)
 
 Los datos correspondientes al cierre de 2026 se descargarán en enero de 2027.
